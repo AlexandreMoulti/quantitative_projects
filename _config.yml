@@ -1,0 +1,18 @@
+title: Quantitative Projects
+description: Notes and write-ups on quantitative finance projects.
+author: Alexandre Moulti
+lang: en
+url: https://alexandremoulti.github.io
+baseurl: /quantitative_projects
+timezone: Europe/Paris
+permalink: /:year/:month/:title/
+markdown: kramdown
+highlighter: rouge
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: post}
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]
